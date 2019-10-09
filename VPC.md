@@ -1,4 +1,4 @@
-On AWS, a VPC is a virtual private cloud. Creating a VPC means creating a set of available IPs that will be further organized in subnets. AWS has some pre-configured VPCs. Choose the "VPC with Public and Private Subnets" to be able to set up a simple and secure configuration.
+On AWS, a **VPC is a virtual private cloud**. Creating a VPC means creating a set of available IPs that will be further organized in subnets. AWS has some pre-configured VPCs. Choose the "**VPC with Public and Private Subnets**" to be able to set up a simple and secure configuration.
 
 * VPC IPv4 CIDR block : 192.168.0.0/16    (which makes 65 531 available IPs for the VPC)
 * No IPv6
