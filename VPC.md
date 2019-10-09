@@ -5,3 +5,5 @@ On AWS, a VPC is a virtual private cloud. Creating a VPC means creating a set of
 * No IPv6
 
 Path: VPC Dashboard -> Create VPC -> (enter parameters) -> Create
+
+Don't forget to give it a Name tag...
