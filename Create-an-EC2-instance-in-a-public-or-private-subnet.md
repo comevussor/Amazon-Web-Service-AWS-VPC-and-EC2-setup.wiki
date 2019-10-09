@@ -14,10 +14,10 @@ This is where we choose the instance location in the VPC.
 * Advanced details, User data : paste here a script tha will be executed at creation time 
 
 Path: 
--> EC2 Dashboard
--> Launch Instance
--> choose an AMI -> Select
--> choose an instance type -> Next: Configure instance details
--> set parameters
+* -> EC2 Dashboard
+* -> Launch Instance
+* -> choose an AMI -> Select
+* -> choose an instance type -> Next: Configure instance details
+* -> set parameters
 
 
