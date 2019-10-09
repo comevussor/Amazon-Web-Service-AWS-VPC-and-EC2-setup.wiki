@@ -19,3 +19,9 @@ Path:
 Tip : make sure that your VPCs IP ranges don't overlap in case you want to peer them.
 
 Warning : NAT instance will be started at once therefore charges will start running too.
+
+Once this is done, the route table of the public subnet has an internet getaway (igw) entry.
+The private subnet has an elastic network interface (eni) entry.
+It shows that one is open to the world, not the other.
+
+BUT, if you check you NAT's security group, notice that inbound traffic is open only for this same security group as a source. Obviously, we would like to access the network from outside. Therefore Edit it and change the source to "Anywhere".
