@@ -13,13 +13,13 @@ This is where we choose the instance location in the VPC.
 * Network interface : allows using a reserved IP for a web server for example
 * Advanced details, User data : paste here a script tha will be executed at creation time
 
-Configure security group:
+### Configure security group:
 * give it a name
 * keep ssh port open from any source 
 * open "All ICMP - IPv4" from any source so that machine can be pinged
 * open HTTP, HTTPs or any required stuff
 
-Path: 
+### Path: 
 * -> EC2 Dashboard
 * -> Launch Instance
 * -> choose an AMI -> Select
