@@ -10,10 +10,10 @@ On AWS, a VPC is a virtual private cloud. Creating a VPC means creating a set of
 * Default hardware tenancy
 
 Path:
--> VPC Dashboard (home page) 
--> Launch VPC Wizard 
--> Choose VPC with public and private subnet
--> (enter parameters) 
--> Create VPC
+* -> VPC Dashboard (home page) 
+* -> Launch VPC Wizard 
+* -> Choose VPC with public and private subnet
+* -> (enter parameters) 
+* -> Create VPC
 
 Tip : make sure that your VPCs IP ranges don't overlap in case you want to peer them.
