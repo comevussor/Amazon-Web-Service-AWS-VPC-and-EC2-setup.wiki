@@ -1,6 +1,7 @@
-On AWS, a VPC is a virtual private cloud. It's main purpose is to have a set of available IPs that will be further organized in subnets. I usually choose the following ones.
+On AWS, a VPC is a virtual private cloud. Creating a VPC means creating a set of available IPs that will be further organized in subnets. I usually choose the following ones.
 
 * IPv4 CIDR block : 192.168.30.0/22    (which makes 1 024 available IPs)
 
 * No IPv6
 
+Path: VPC Dashboard -> Create VPC -> (enter parameters) -> Create
