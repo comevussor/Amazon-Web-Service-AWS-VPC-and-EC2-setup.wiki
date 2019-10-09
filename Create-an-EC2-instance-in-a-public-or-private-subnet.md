@@ -33,5 +33,5 @@ Path:
 * -> Launch Instances
 * -> View Instances
 
-
+Check at once that a public IP has been assigned if required.
 
