@@ -11,13 +11,27 @@ This is where we choose the instance location in the VPC.
 * Subnet : choose relevant subnet
 * Auto-assign Public IP : Enable when in a public subnet, disable in a private subnet.
 * Network interface : allows using a reserved IP for a web server for example
-* Advanced details, User data : paste here a script tha will be executed at creation time 
+* Advanced details, User data : paste here a script tha will be executed at creation time
+
+Configure security group:
+* give it a name
+* keep ssh port open from any source 
+* open "All ICMP - IPv4" from any source so that machine can be pinged
+* open HTTP, HTTPs or any required stuff
 
 Path: 
 * -> EC2 Dashboard
 * -> Launch Instance
 * -> choose an AMI -> Select
 * -> choose an instance type -> Next: Configure instance details
-* -> set parameters
+* -> set parameters  -> Next : Add Storage
+* -> choose hard drive capacity -> Next : Add tag
+* -> set a Name tag -> Next : Configure Security Group
+* -> set parameters -> Review and Launch
+* -> Launch
+* -> Choose a pair
+* -> Launch Instances
+* -> View Instances
+
 
 
