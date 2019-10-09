@@ -17,3 +17,5 @@ Path:
 * -> Create VPC
 
 Tip : make sure that your VPCs IP ranges don't overlap in case you want to peer them.
+
+Warning : NAT instance will be started at once therefore charges will start running too.
