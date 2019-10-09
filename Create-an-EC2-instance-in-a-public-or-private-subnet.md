@@ -3,7 +3,7 @@ An EC2 instance is a virtual server in the Elastic Compute Cloud. Creating an EC
 simple image : Amazon Linux 2 AMI (HVM), SSD Volume Type. It is based on a Amazon specific linux distribution.
 simple instance type : t2.micro
 
-###Configure instance details page.
+### Configure instance details page.
 
 This is where we choose the instance location in the VPC.
 
