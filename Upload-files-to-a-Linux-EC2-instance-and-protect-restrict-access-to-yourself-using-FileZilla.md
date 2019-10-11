@@ -1,7 +1,7 @@
 This is useful to upload a private key file.
 
 ### Pre-requisites
-see [Connect to an EC2 instance in SSH mode with PuTTY](https://github.com/comevussor/Amazon-Web-Service-AWS-VPC-and-EC2-setup/wiki/Connect-to-an-EC2-instance-in-SSH-mode-with-PuTTY)
+Same as for [Connect to an EC2 instance in SSH mode with PuTTY](https://github.com/comevussor/Amazon-Web-Service-AWS-VPC-and-EC2-setup/wiki/Connect-to-an-EC2-instance-in-SSH-mode-with-PuTTY)
 
 ### Step by step
 * Download and install FileZilla from [here](https://filezilla-project.org/)
