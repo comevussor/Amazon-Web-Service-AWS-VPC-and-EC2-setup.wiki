@@ -1,8 +1,7 @@
 Download and install PuTTYgen from [here](https://the.earth.li/~sgtatham/putty/latest/w64/puttygen.exe).
 
-Launch PuTTYgen.
-
 ### Step by step
+* Launch PuTTYgen
 * click "Load" ("Load an existing private key file")
 * in the extension list choose "All files (*.*)"
 * navigate to the folder where your file is located
