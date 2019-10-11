@@ -32,4 +32,6 @@ Once this is done, the route table of the public subnet has an internet getaway 
 The private subnet has an elastic network interface (eni) entry.
 It shows that one is open to the world, not the other.
 
+### Adjust
+
 BUT, if you check your NAT's security group (go to EC2 Dashboard->Instances->click on the NAT), notice that inbound traffic is open only for this same security group as a source. Obviously, we would like to access the network from outside. Therefore Edit it and change the source to "Anywhere".
