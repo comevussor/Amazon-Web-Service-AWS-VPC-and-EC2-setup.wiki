@@ -1,4 +1,4 @@
-Download and install PuTTYgen from [here](https://the.earth.li/~sgtatham/putty/latest/w64/puttygen.exe).
+Download and install PuTTYgen from [here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 
 ### Step by step
 * Launch PuTTYgen
