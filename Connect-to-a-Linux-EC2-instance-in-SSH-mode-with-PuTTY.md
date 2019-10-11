@@ -19,4 +19,6 @@
 * you probably want to save your parameters : enter a session name in "Saved sessions" field and click "Save"
 * click Open
 * do whatever you want with the security alert
-* you are logged in
+* enter your user name
+
+You may start working !
