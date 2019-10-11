@@ -13,6 +13,6 @@ Type : SSH ; Protocol : TCP ; Port Range : 22 ; Source : 0.0.0.0/0
      * -> Add Rule
      * -> (enter parameters) -> Save
 
-### Security warning
-With the above parameters, your port is open to the world (Amazon will probably warn you about that), if you want your port to be open only to your PC, enter your public IP address in the Source field.
- 
+### Security warnings
+1. With the above parameters, your port is open to the world (Amazon will probably warn you about that), if you want your port to be open only to your PC, enter your public IP address in the Source field.
+2. As mentionned above, your really modify the security group, not the instance. It means that any other instance running on the same security group will have an SSH port open too.
