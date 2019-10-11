@@ -10,8 +10,8 @@ This is where we choose the instance location in the VPC.
 * Network : choose relevant VPC
 * Subnet : choose relevant subnet
 * Auto-assign Public IP : 
-     1. in a public subnet : when enabled, you get a public IP which may differ at each instance reboot, when disabled, you don't have any public IP for this instance but you can manually assign one later on.
-     2. in a private subnet : disable
+     * in a public subnet : when enabled, you get a public IP which may differ at each instance reboot, when disabled, you don't have any public IP for this instance but you can manually assign one later on.
+     * in a private subnet : disable
 * Network interface : allows using a reserved IP for a web server for example
 * Advanced details, User data : paste here a script tha will be executed at creation time
 
