@@ -1,6 +1,7 @@
 An EC2 instance is a virtual server in the Elastic Compute Cloud. Creating an EC2 Instance means choosing some hardware and some OS to run on it. For hardware, we choose among presed configurations called Instance Types. For OS, we choose among predefined images called AMI for Amazon Machine Image. An EC2 instance has to be in a subnet.
 
-simple image : Amazon Linux 2 AMI (HVM), SSD Volume Type. It is based on a Amazon specific linux distribution.
+### Choose an image
+Amazon Linux 2 AMI (HVM), SSD Volume Type. It is based on a Amazon specific linux distribution.
 simple instance type : t2.micro
 
 ### Configure instance details page.
