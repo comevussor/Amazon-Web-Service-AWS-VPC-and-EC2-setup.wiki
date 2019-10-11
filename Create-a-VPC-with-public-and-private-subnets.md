@@ -20,7 +20,11 @@ On AWS, a **VPC is a virtual private cloud**. Creating a VPC means creating a se
 
 Tip : make sure that your VPCs IP ranges don't overlap in case you want to peer them.
 
-Warning : NAT instance will be started at once therefore charges will start running too. Btw, give it a name at once.
+### Warning
+NAT instance will be started at once (btw, give it a name at once) therefore charges will start running too:
+* charges for running EC2 instance : stops when stopping (shutting down) instance
+* charges for hard disk (Elastic Block Store EBS) usage : stops when terminating (deleting) instance
+* charges for elastic IP reservation : free if in usage, expensive once corresponding instance is deleted. Don't forget to delete it when you don't need it anymore.
 
 Once this is done, the route table of the public subnet has an internet getaway (igw) entry.
 The private subnet has an elastic network interface (eni) entry.
