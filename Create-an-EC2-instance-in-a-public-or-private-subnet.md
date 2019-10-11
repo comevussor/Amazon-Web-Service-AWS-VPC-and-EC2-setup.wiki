@@ -39,7 +39,7 @@ This is where we choose the instance location in the VPC.
 ### Check
 Check at once that a public IP has been assigned if required.
 
-###Warning about charges
+### Warning about charges
 Charges will start running at once.
 * charges for running EC2 instance : stops when stopping (shutting down) instance
 * charges for hard disk (Elastic Block Store EBS) usage : stops when terminating (deleting) instance
