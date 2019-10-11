@@ -26,6 +26,8 @@ NAT instance will be started at once (btw, give it a name at once) therefore cha
 * charges for hard disk (Elastic Block Store EBS) usage : stops when terminating (deleting) instance
 * charges for elastic IP reservation : free if in usage, expensive once corresponding instance is deleted. Don't forget to delete it when you don't need it anymore.
 
+### Check
+
 Once this is done, the route table of the public subnet has an internet getaway (igw) entry.
 The private subnet has an elastic network interface (eni) entry.
 It shows that one is open to the world, not the other.
