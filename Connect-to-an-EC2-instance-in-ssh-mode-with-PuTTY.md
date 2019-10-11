@@ -6,4 +6,11 @@
 
 ### Step by step
 * Launch PuTTY
-* 
+* Enter your EC2 instance public IP address in "Host name field"
+* Make sure that Port is 22 and type is SSH
+* In the left pane, go to Connection->SSH->Auth to load your private key
+* Comme back to the Session pane
+* you probably want to save your parameters : enter a session name in "Saved sessions" field and click "Save"
+* click Open
+* do whatever you want with the security alert
+* you are logged in
