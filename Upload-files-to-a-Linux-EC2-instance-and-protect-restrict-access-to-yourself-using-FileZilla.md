@@ -23,4 +23,4 @@ Especially if you have uploaded a private key, do it at once.
 
 [Connect to your EC2 instance in SSH mode with PuTTY](https://github.com/comevussor/Amazon-Web-Service-AWS-VPC-and-EC2-setup/wiki/Connect-to-an-EC2-instance-in-SSH-mode-with-PuTTY)
 
-Enter command line : `chmod 400 myKeyPair.ppk`
+Enter command line : `chmod 400 myFileName.myExtension`
