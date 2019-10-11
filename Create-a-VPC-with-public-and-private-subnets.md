@@ -20,7 +20,7 @@ On AWS, a **VPC is a virtual private cloud**. Creating a VPC means creating a se
 
 Tip : make sure that your VPCs IP ranges don't overlap in case you want to peer them.
 
-### Warning
+### Warning about charges
 NAT instance will be started at once (btw, give it a name at once) therefore charges will start running too:
 * charges for running EC2 instance : stops when stopping (shutting down) instance
 * charges for hard disk (Elastic Block Store EBS) usage : stops when terminating (deleting) instance
