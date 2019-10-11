@@ -9,7 +9,9 @@ This is where we choose the instance location in the VPC.
 
 * Network : choose relevant VPC
 * Subnet : choose relevant subnet
-* Auto-assign Public IP : Enable when in a public subnet, disable in a private subnet.
+* Auto-assign Public IP : 
+- in a public subnet : when enabled, you get a public IP which may differ at each instance reboot, when disabled, you don't have any public IP for this instance but you can manually assign one later on.
+- in a private subnet : disable
 * Network interface : allows using a reserved IP for a web server for example
 * Advanced details, User data : paste here a script tha will be executed at creation time
 
@@ -33,5 +35,13 @@ This is where we choose the instance location in the VPC.
 * -> Launch Instances
 * -> View Instances
 
+### Check
 Check at once that a public IP has been assigned if required.
+
+###Warning about charges
+Charges will start running at once.
+* charges for running EC2 instance : stops when stopping (shutting down) instance
+* charges for hard disk (Elastic Block Store EBS) usage : stops when terminating (deleting) instance
+* charges for elastic IP reservation : free if in usage, expensive once corresponding instance is deleted. Don't forget to delete it when you don't need it anymore.
+
 
